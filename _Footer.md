@@ -1,0 +1,1 @@
+© of FC Chess wiki by AdmiralEmser 2022.
